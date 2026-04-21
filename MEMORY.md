@@ -1,0 +1,1 @@
+- [Tool and format preferences](tool_and_format_preferences.md) — mgrep for search, no auto-formatting without demand
